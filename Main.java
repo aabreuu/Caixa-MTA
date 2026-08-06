@@ -6,5 +6,19 @@ public class Main{
 
     }
 
-
 }
+class User {
+    String name;
+    String cpf
+}
+
+class Builder(String name, String cpf) {
+    this.name = name;
+    this.cpf = cpf;
+}
+
+
+// Colocar o resto dos métodos e atributos depois
+
+    
+    
