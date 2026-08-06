@@ -12,7 +12,7 @@ class User {
     String cpf
 }
 
-class Builder(String name, String cpf) {
+void builder(String name, String cpf) {
     this.name = name;
     this.cpf = cpf;
 }
