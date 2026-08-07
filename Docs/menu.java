@@ -23,7 +23,7 @@ public class JavaApplication8 {
             if (opcao == 4) {
             }
 
-            switch (opcao) {
+            switch (opcao) { // Break temporário ;w;
             case 1:
                 break;
 
