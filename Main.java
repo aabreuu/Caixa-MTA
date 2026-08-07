@@ -2,24 +2,14 @@ public class Main{
 
     public static void main(String [] args){
 
-        System.out.print("Hello World");
-        
+        System.out.print("Carregando...");
+        User user1 = new User("João", "123.456.789-00", 1999);
+        int year = user1.calculateAge();           // <-- não está implementado
+        System.out.println(year); // acho que está muito errado isso :p
+
+
     }
 
-}
-class User {
-    String name;
-    String cpf
-    
+   
 }
 
-void builder(String name, String cpf) {
-    this.name = name;
-    this.cpf = cpf;
-}
-
-void calculateAge{ // NÃO É INT AGE, USAR DATA E RETORNAR IDADE
-
-
-
-}
