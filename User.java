@@ -21,7 +21,6 @@ public calculateAge(Integer actualYear, Integer yearBirth, Integer idade){ // N�
 
 
     Integer idade = yearNow - yearBirth; // Imagine que quando a gente subtrair a data de nascimento do usuário com a data atual irá obter a idade
-    return idade; // Aqui a gente retorna a idade que O USUÁRIO NÃO DEVE VER NO SISTEMA
- // ano de nascimento - ano atual = idade ? usar o ano como para calcular a idade?
+    return idade; // Aqui retorna a idade que o usuário vai ver, porém sem colocar diretamente no sistema
 }
 }
