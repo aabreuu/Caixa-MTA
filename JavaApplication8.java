@@ -15,7 +15,7 @@ public class JavaApplication8 {
             System.out.println("Opção 2\n");
             System.out.println("Opção 3\n");
             System.out.println("Opção 4\n");
-            System.out.println(("------------------------------\\n");
+            System.out.println("------------------------------\\n");
             System.out.println("Digite uma opção: ");
 
             int opcao = menu.nextInt();
