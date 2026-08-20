@@ -1,4 +1,7 @@
 import java.util.Scanner;
+import java.time.chronos;
+
+private char year_actual = Year.now();// testes https://medium.com/@gui.dani13/trabalhando-com-datas-em-java-9ae035c80707
 
 public class User {
     String name;
@@ -14,13 +17,13 @@ public class User {
     }
 
 
-    public int calculateAge(Integer actualYear, Integer yearBirth, Integer idade){ // NÃO É INT AGE, USAR DATA E RETORNAR IDADE  <--- como assim poura?
+    public int calculateAge(Integer actualYear, Integer yearBirth, Integer idade){ 
         System.out.println("Digite o ano atual: ");
         Integer yearNow = sc.nextInt();
         yearNow -= yearBirth;
 
 
-        idade = yearNow - yearBirth; // Imagine que quando a gente subtrair a data de nascimento do usuário com a data atual irá obter a idade
-        return idade; // Aqui retorna a idade que o usuário vai ver, porém sem colocar diretamente no sistema
+        idade = yearNow - yearBirth;
+        return idade;
     }
 }
